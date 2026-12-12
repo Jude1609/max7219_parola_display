@@ -12,6 +12,8 @@ A scrolling **dot-matrix display** that shows motor-temperature status and raise
 - (Demo uses simulated temperature; swap in a real sensor easily)
 
 ## Wiring (software SPI)
+![Wiring](docs/wiring.png)
+
 | Signal | ESP32 |
 |---|---|
 | DIN | GPIO4 |

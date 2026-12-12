@@ -1,0 +1,9 @@
+digraph G { bgcolor="#0b1220"; pad=0.3; nodesep=0.4; ranksep=0.7; node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, color="#22d3ee", fillcolor="#0f1b2d", fontcolor="#e6f6ff", penwidth=1.6]; edge [color="#3b5b7a", penwidth=1.6, fontcolor="#9fb6cf", fontsize=10]; rankdir=LR;
+  board [label="ESP32", fillcolor="#12263a", color="#34d399"];
+  m1 [label="MAX7219 #1", fillcolor="#1a1440", color="#a78bfa"];
+  m2 [label="MAX7219 #2", fillcolor="#1a1440", color="#a78bfa"];
+  m3 [label="MAX7219 #3", fillcolor="#1a1440", color="#a78bfa"];
+  m4 [label="MAX7219 #4", fillcolor="#1a1440", color="#a78bfa"];
+  board -> m1 [label="DIN GPIO4\nCS GPIO5\nCLK GPIO18"];
+  m1 -> m2 -> m3 -> m4 [label="cascade"];
+}
